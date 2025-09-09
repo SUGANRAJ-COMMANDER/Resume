@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0 0 0 0;
+}
+html{
+  scroll-behavior: smooth;
+}
+header{
+  text-align: center;
+  align-content: center;
+  height: 4em;
+  color: black;
+  font: 1.2rem "Fira Sans", sans-serif;
+}
+body{
+  color: dimgrey;
+  
+  font: small-caps bold 24px/1 sans-serif;
+}
+h3{
+  color: black;
+  margin-left: 50px;
+}
+.section1{
+  height:46em;
+  position: relative;
+  width: 100%;
+  font-size: 20px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+.sec1{
+  position: absolute;
+  left: 20%;
+  margin-top: 7em;
+  width: 80%;
+  
+}
+.secbut{
+  display:block;
+  color:white;
+  text-align: center;
+  align-content: center;
+  width: 100px;
+  height: 40px;
+  text-decoration-line: none;
+  background-color: dodgerblue;
+  margin-left: 20%;
+}
+
+.section2{
+  position: relative ;
+  height: 40em;
+  overflow-y: scroll;
+  width: 100%;
+  font-size: 20px;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+.sec2{
+  position: absolute;
+  left: 20%;
+  margin-top: 7em;
+  width: 80%;
+}
+
+.in{
+  outline:0;
+  border: 0;
+  border-bottom: 2px solid dimgray;
+  display:block;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  background: transparent;
+  width: 220px;
+}
+
+.head{
+  height: 50em;
+  display:none;
+  margin: 10px;
+  color: black;
+}
+
+.profile{
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+}
+img{
+  display: absolute;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+.detail{
+  display: inline-block;
+  margin-left: 10px;
+  width:220px;
+  height: 100px;
+  text-align: center;
+  margin-top: -12px;
+  color: black;
+}
+
+.box {
+  background-color: forestgreen;
+  display: block;
+  height: auto;
+  padding: 5px;
+  margin: 5px;
+  color: white;
+  border-radius: 5px;
+}
+
+.in1{
+  display: inline-block;
+  width:70px;
+  height:20px;
+  color:white;
+  background-color: dodgerblue;
+}
+
+.in12{
+  outline:0;
+  border: 0;
+  border-bottom: 2px solid dimgray;
+  display: inline-block;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  background: transparent;
+  width: 150px;
+}

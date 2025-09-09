@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HTML</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header><h1>RESUME BUILDER</h1></header>
+  <div>
+  <section id="head" class="head">
+      <span id="profile" class="profile">
+      </span>
+      <span id="detail" class="detail">
+        <h1 id="hname">xxx</h1>
+        <h4 id="hrole">yyy</h4>
+        <p id="hemail">zzz</p>
+      </span>
+      <div id="next" class="next">
+        <span class="box">
+          <h4>EDUCATION</h4>
+        </span>
+        <span class="box">
+          <h4>SKILLS</h4>
+        </span>
+        <span class="box">
+          <h4>CERTIFICATION</h4>
+        </span>
+        <span class="box">
+            <h4>PROJECTS</h4>
+        </span>
+      </div>
+  </section>
+  </div>
+  <form>
+  <div id="section1" class="section1">
+    <span class="sec1">
+    <h3 style="margin-left: 10%;">PERSONAL DETAILS</h3><br></br>
+    <label>Profile Image:</label>
+<input type="file" id="profilePic" accept="image/*" onchange="previewImage(event)"><br>
+    <label>Name:</label>
+    <input type="text" id="name" class="in"required>
+    <label>Role:</label>
+    <input type="text" id="role" class="in">
+    <label>Phone no:</label>
+    <input type="tel" id="phno" class="in" pattern="[0-9]{10}">
+    <label>Email:</label>
+    <input type="email" id="email" class="in"><br></br>
+    <a class="secbut" href="#section2">next</a>
+    
+    </span>
+  </div>
+  <section id="section2" class="section2">
+    <span class="sec2">
+    <h3>EDUCATION</h3><br><br>
+    <label>Place :</label>
+    <input type="text" id="place" class="in"></br>
+    <label>Cgpa:</label>
+    <input type="number" id="cgpa" class="in"><br><br>
+    
+    <h3>SKILLS</h3><br>
+    <span id="skillspan">
+      <input type="number" name="skill" id="skill" placeholder="enter no of skills" class="in12">
+      <button type="button" onclick="addInput('skill')" class="in1">ADD</button></br></br>
+    </span>
+    <h3>CERTIFICATION</h3><br>
+    <span id="certificatespan">
+      <input type="number" name="certificate" id="certificate" placeholder="enter no of skills" class="in12">
+      <button type="button" onclick="addInput('certificate')" class="in1">ADD</button></br></br>
+    </span>
+    <h3>PROJECTS</h3><br>
+    <p>start1
+      start2
+      start3
+    </p>
+    <span id="projectspan">
+      <input type="number" name="project" id="project" placeholder="enter no of skills" class="in12">
+      <button type="button" onclick="addInput('project')" class="in1">ADD</button>
+      </br></br>
+    </span>
+    
+        <button class="secbut" type="button" onclick="Click()">Generate</button>
+        </br></br>
+    </span>
+  </section>
+  </form>
+  
+  <script src="main.js"></script>
+</body>
+</html>
